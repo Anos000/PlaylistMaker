@@ -1,0 +1,36 @@
+<resources>
+
+
+    <style name="Playlist" />
+
+    <style name="Playlist.TitleText">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:fontFamily">@font/playlist_title</item>
+    </style>
+
+    <style name="Playlist.BodyText">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">@font/playlist_body</item>
+    </style>
+
+    <style name="Playlist.MainButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">0dp</item>
+        <item name="android:layout_weight">1</item>
+
+        <item name="android:fontFamily">@font/playlist_body</item>
+        <item name="android:textAllCaps">false</item>
+
+
+        <item name="android:elevation">0dp</item>
+        <item name="android:stateListAnimator">@null</item>
+
+        <item name="backgroundTint">@color/button_background</item>
+        <item name="android:textColor">@color/text_on_button</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="iconTint">@color/icon_tint</item>
+    </style>
+
+</resources>
